@@ -74,6 +74,11 @@ export const QuickSearchModal: React.FC<QuickSearchModalProps> = ({ onNavigateTa
 
   const handleArticleSelect = (a: typeof ARTICLES[0]) => {
     setIsSearchOpen(false);
+    if (a.dedicatedPageTab) {
+      onNavigateTab(a.dedicatedPageTab);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
     setSelectedArticle(a);
   };
 

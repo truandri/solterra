@@ -128,7 +128,9 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setCurrentTab }) => 
           {/* Desktop Navigation Links */}
           <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
             {navLinks.map((link) => {
-              const isActive = currentTab === link.id;
+              const isActive =
+                currentTab === link.id ||
+                (link.id === 'blog' && currentTab === 'hiking-guide');
               return (
                 <button
                   key={link.id}

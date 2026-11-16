@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="hikeSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#023047"/>
+      <stop offset="50%" stop-color="#219ebc"/>
+      <stop offset="100%" stop-color="#8ecae6"/>
+    </linearGradient>
+    <linearGradient id="lensTint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#023047"/>
+      <stop offset="60%" stop-color="#219ebc"/>
+      <stop offset="100%" stop-color="#ffb703" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="packBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb8500"/>
+      <stop offset="100%" stop-color="#c85a00"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#hikeSky)"/>
+
+  <!-- Overland Track & Blue Mountains Ridge Silhouette -->
+  <path d="M0 540 L220 340 L450 470 L720 260 L980 430 L1200 320 L1200 800 L0 800 Z" fill="#011d2c" opacity="0.55"/>
+  <path d="M0 620 L280 460 L560 580 L840 390 L1200 540 L1200 800 L0 800 Z" fill="#023047" opacity="0.85"/>
+
+  <!-- Golden Australian Sun -->
+  <circle cx="940" cy="180" r="85" fill="#ffb703"/>
+  <circle cx="940" cy="180" r="125" fill="#fb8500" opacity="0.22"/>
+
+  <!-- Hiking Backpack Graphic (Left Center) -->
+  <g transform="translate(210, 150)">
+    <!-- Pack Frame & Lid -->
+    <rect x="40" y="60" width="210" height="310" rx="44" fill="url(#packBody)" stroke="#FAF8F5" stroke-width="5"/>
+    <path d="M40 120 Q 145 145 250 120 L250 75 Q 145 45 40 75 Z" fill="#023047" stroke="#ffb703" stroke-width="4"/>
+    <!-- Daisy Chain & Buckles -->
+    <rect x="125" y="110" width="40" height="22" rx="5" fill="#ffb703"/>
+    <rect x="75" y="180" width="140" height="120" rx="20" fill="#023047" opacity="0.88" stroke="#8ecae6" stroke-width="3"/>
+    <text x="145" y="238" fill="#ffb703" font-family="'Outfit', sans-serif" font-weight="800" font-size="18" text-anchor="middle" letter-spacing="2">RECYCLED</text>
+    <text x="145" y="262" fill="#8ecae6" font-family="sans-serif" font-weight="700" font-size="13" text-anchor="middle" letter-spacing="2">PFAS-FREE</text>
+    <!-- Top Grab Loop -->
+    <path d="M115 60 C115 20 175 20 175 60" fill="none" stroke="#FAF8F5" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- UV400 Sunglasses Graphic (Right Center) -->
+  <g transform="translate(530, 210)">
+    <rect x="20" y="30" width="180" height="125" rx="34" fill="#023047" stroke="#ffb703" stroke-width="5"/>
+    <rect x="250" y="30" width="180" height="125" rx="34" fill="#023047" stroke="#ffb703" stroke-width="5"/>
+    <path d="M195 72 Q 225 56 255 72" fill="none" stroke="#ffb703" stroke-width="10" stroke-linecap="round"/>
+    <rect x="34" y="44" width="152" height="97" rx="24" fill="url(#lensTint)"/>
+    <rect x="264" y="44" width="152" height="97" rx="24" fill="url(#lensTint)"/>
+    <!-- Polarized Glint -->
+    <polygon points="48,54 115,54 85,130 48,130" fill="#ffffff" opacity="0.32"/>
+    <polygon points="278,54 345,54 315,130 278,130" fill="#ffffff" opacity="0.32"/>
+    <rect x="135" y="180" width="180" height="44" rx="12" fill="#ffb703"/>
+    <text x="225" y="208" fill="#023047" font-family="'Outfit', sans-serif" font-weight="900" font-size="18" text-anchor="middle" letter-spacing="2">UV400 SHIELD</text>
+  </g>
+
+  <!-- Editorial Banner -->
+  <rect x="160" y="575" width="880" height="130" rx="26" fill="#FAF8F5" opacity="0.96"/>
+  <text x="600" y="630" fill="#023047" font-family="'Outfit', sans-serif" font-weight="900" font-size="30" text-anchor="middle" letter-spacing="1.5">ECO HIKING BACKPACKS &amp; UV400 SUNGLASSES</text>
+  <text x="600" y="670" fill="#fb8500" font-family="sans-serif" font-weight="700" font-size="16" text-anchor="middle" letter-spacing="3.5">THE ESSENTIAL GUIDE FOR SUSTAINABLE AUSTRALIAN ADVENTURES</text>
+</svg>

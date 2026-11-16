@@ -222,6 +222,11 @@ export const Footer: React.FC<FooterProps> = ({ setCurrentTab }) => {
                 </button>
               </li>
               <li>
+                <button onClick={() => navigateTo('hiking-guide')} className="hover:text-white transition-colors text-[#ffb703] font-semibold">
+                  UV400 &amp; Hiking Backpack Guide
+                </button>
+              </li>
+              <li>
                 <button onClick={() => navigateTo('contact')} className="hover:text-white transition-colors">
                   Become an Ethical Brand Partner
                 </button>

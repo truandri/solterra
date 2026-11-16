@@ -15,8 +15,21 @@ import { ARTICLES } from '../data/articles';
 import { useCart } from '../context/CartContext';
 import { Article } from '../types';
 
-export const BlogPage: React.FC = () => {
+interface BlogPageProps {
+  setCurrentTab?: (tab: string) => void;
+}
+
+export const BlogPage: React.FC<BlogPageProps> = ({ setCurrentTab }) => {
   const { setSelectedArticle } = useCart();
+
+  const handleOpenArticle = (article: Article) => {
+    if (article.dedicatedPageTab && setCurrentTab) {
+      setCurrentTab(article.dedicatedPageTab);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    setSelectedArticle(article);
+  };
 
   const [activeCategory, setActiveCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState('');
@@ -68,7 +81,7 @@ export const BlogPage: React.FC = () => {
       {/* Featured Cover Story */}
       {featuredArticle && activeCategory === 'All' && !searchQuery && (
         <div 
-          onClick={() => setSelectedArticle(featuredArticle)}
+          onClick={() => handleOpenArticle(featuredArticle)}
           className="bg-white rounded-3xl border border-[#023047]/10 overflow-hidden shadow-xl hover:shadow-2xl transition-all cursor-pointer group grid grid-cols-1 lg:grid-cols-12"
         >
           <div className="lg:col-span-7 aspect-[16/10] lg:aspect-auto overflow-hidden bg-[#F4EFEA] relative">
@@ -199,7 +212,7 @@ export const BlogPage: React.FC = () => {
           {filteredArticles.map((article) => (
             <div
               key={article.id}
-              onClick={() => setSelectedArticle(article)}
+              onClick={() => handleOpenArticle(article)}
               className="bg-white rounded-3xl border border-[#023047]/10 overflow-hidden shadow-sm hover:shadow-xl transition-all cursor-pointer group flex flex-col justify-between"
             >
               <div>

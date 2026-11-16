@@ -469,7 +469,14 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentTab, setSelectedCa
           {featuredArticles.map((article) => (
             <div
               key={article.id}
-              onClick={() => setSelectedArticle(article)}
+              onClick={() => {
+                if (article.dedicatedPageTab) {
+                  setCurrentTab(article.dedicatedPageTab);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                  setSelectedArticle(article);
+                }
+              }}
               className="bg-white rounded-3xl border border-[#023047]/10 overflow-hidden shadow-sm hover:shadow-xl transition-all cursor-pointer group flex flex-col"
             >
               <div className="aspect-[16/10] overflow-hidden bg-[#F4EFEA] relative">

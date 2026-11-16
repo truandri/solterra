@@ -85,6 +85,10 @@ export interface Article {
   tags: string[];
   keyTakeaways: string[];
   relatedProductIds?: string[];
+  metaTitle?: string;
+  metaDescription?: string;
+  seoKeywords?: string[];
+  dedicatedPageTab?: string;
 }
 
 export interface BrandPartner {

@@ -7,6 +7,7 @@ import artGearLongevityImg from '../assets/articles/art-gear-longevity.svg';
 import artBrandSpotlightImg from '../assets/articles/art-brand-spotlight.svg';
 import artLeaveNoTraceImg from '../assets/articles/art-leave-no-trace.svg';
 import artCoastalExpeditionsImg from '../assets/articles/art-coastal-expeditions.svg';
+import artHikingUv400Img from '../assets/articles/art-hiking-uv400-backpacks.svg';
 
 import avatarJulian from '../assets/team/avatar-julian.svg';
 import avatarMaya from '../assets/team/avatar-maya.svg';
@@ -14,6 +15,83 @@ import avatarFinnigan from '../assets/team/avatar-finnigan.svg';
 import avatarZara from '../assets/team/avatar-zara.svg';
 
 export const ARTICLES: Article[] = [
+  {
+    id: 'art-07',
+    title: 'Eco-Friendly Hiking Backpacks & UV400 Sunglasses: The Essential Guide for Sustainable Australian Adventures',
+    slug: 'eco-friendly-hiking-backpacks-uv400-sunglasses',
+    category: 'Sun Protection',
+    excerpt: 'Whether you\'re tackling Tasmania\'s Overland Track, exploring the Blue Mountains, or planning your next eco-conscious overseas adventure, choosing sustainable hiking gear matters.',
+    readTime: '7 min read',
+    date: 'November 16, 2026',
+    author: {
+      name: 'Maya Henderson',
+      role: 'Head of Gear Research & Trail Guide',
+      avatar: avatarMaya
+    },
+    coverImage: artHikingUv400Img,
+    tags: [
+      'environmentally friendly sunglasses UV400',
+      'eco friendly sunglasses Australia',
+      'sustainable sunglasses brands',
+      'hiking sunglasses Australia',
+      'eco friendly hiking backpack'
+    ],
+    metaTitle: 'Eco-Friendly UV400 Sunglasses for Hiking | Sustainable Australian Brands',
+    metaDescription: 'Discover eco-friendly UV400 sunglasses, sustainable Australian eyewear brands, and hiking gear essentials that protect your eyes and the environment on every adventure.',
+    seoKeywords: [
+      'environmentally friendly sunglasses UV400',
+      'eco friendly sunglasses Australia',
+      'sustainable sunglasses brands',
+      'UV protection sunglasses',
+      'hiking sunglasses Australia',
+      'best sunglasses for hiking',
+      'sustainable travel gear',
+      'eco friendly hiking backpack',
+      'outdoor sunglasses UV400'
+    ],
+    dedicatedPageTab: 'hiking-guide',
+    keyTakeaways: [
+      'UV400 sunglasses block 99-100% of harmful UVA and UVB radiation under harsh Australian trail conditions.',
+      'Look for recycled ocean plastics, castor bean oil bio-frames, ethical manufacturing, and long-term durability.',
+      'Pair UV400 eyewear with backpacks made from recycled nylon/polyester, Bluesign® approved materials, and PFAS-free coatings.'
+    ],
+    content: `
+Whether you're tackling Tasmania's Overland Track, exploring the Blue Mountains, or planning your next eco-conscious overseas adventure, choosing sustainable hiking gear matters. Today's outdoor enthusiasts want more than performance. They want products that protect both themselves and the natural environments they love.
+
+One often-overlooked piece of hiking gear is a quality pair of environmentally friendly sunglasses with UV400 protection. Alongside a reliable hiking backpack, sustainable sunglasses help reduce your environmental footprint while providing essential protection during long days on the trail.
+
+### Why UV400 Sunglasses Are Essential for Hikers
+
+Australian conditions are among the harshest in the world when it comes to sun exposure. UV rays can damage your eyes even on cloudy days, especially when hiking at altitude or near reflective surfaces such as water, sand, and snow.
+
+UV400 sunglasses block 99-100% of harmful UVA and UVB radiation, helping to protect against: Eye strain during long hikes, Photokeratitis (sunburn of the eye), Long-term cataract development, Retinal damage from prolonged exposure, and Reduced visibility and trail safety. For hikers, UV400 protection should be considered non-negotiable when choosing sunglasses.
+
+### What Makes Sunglasses Environmentally Friendly?
+
+Sustainable sunglasses go beyond recycled packaging. The most eco-friendly brands focus on Recycled Materials (recycled ocean plastic, recycled polyester, reclaimed materials), Bio-Based Frames (castor bean oil and sustainably sourced wood), Ethical Manufacturing (fair labour and carbon reduction initiatives), and Long-Term Durability.
+
+### Best Australian and Eco-Conscious Sunglasses Brands for Outdoor Adventures
+
+1. **Good Citizens** — Melbourne-based Good Citizens creates premium sunglasses from recycled and recyclable materials with circular design. Best for: Sustainable everyday wear and travel.
+
+2. **SOEK® Australia** — Combines fashion-forward designs with plant-based materials and environmentally responsible manufacturing. Best for: Travellers seeking lightweight and eco-friendly sunglasses.
+
+3. **Otis Eyewear** — Founded in Western Australia, Otis is known for mineral glass lenses offering superior clarity and scratch resistance. Best for: Serious hikers wanting long-lasting performance and optical clarity.
+
+4. **Sunski** — Recycled plastic frames and strong commitment to sustainable production. Best for: Adventure travel and outdoor recreation.
+
+5. **Sea2See** — Transforms recovered marine plastic waste into high-quality eyewear. Best for: Sustainability-focused consumers seeking maximum environmental impact.
+
+### Pairing Sustainable Sunglasses with an Eco-Friendly Hiking Backpack
+
+Look for backpacks featuring recycled nylon or recycled polyester construction, Bluesign® approved materials, PFAS-free water-resistant coatings, repair programs and replacement parts, and ethical manufacturing certifications. Leading brands include Patagonia, Osprey, Gregory, Fjällräven, and Deuter.
+
+### Sustainable Adventure Starts with Better Gear Choices
+
+The best outdoor equipment helps you enjoy nature while protecting it for future generations. By choosing eco-friendly hiking backpacks and environmentally friendly UV400 sunglasses, you can reduce waste, support responsible brands, and stay protected under Australia's intense sun.
+    `,
+    relatedProductIds: ['sol-eye-01', 'sol-eye-02', 'sol-trv-01']
+  },
   {
     id: 'art-01',
     title: 'The Modern Explorer’s Guide to Sustainable Travel Essentials',
