@@ -1,11 +1,11 @@
 import { BrandPartner } from '../types';
 
-// ES Module imports for brand visual assets
-import brandOchreImg from '../assets/brands/brand-ochre.svg';
-import brandDriftImg from '../assets/brands/brand-drift.svg';
-import brandReefguardImg from '../assets/brands/brand-reefguard.svg';
-import brandSolaraImg from '../assets/brands/brand-solara.svg';
-import brandPacificImg from '../assets/brands/brand-pacific.svg';
+// ES Module imports for brand visual photography
+import brandOchreImg from '../assets/images/prod_aura_eyewear_1794960749056.jpg';
+import brandDriftImg from '../assets/images/prod_sailcloth_duffel_1794960750862.jpg';
+import brandReefguardImg from '../assets/images/exp_ningaloo_reef_1794960747097.jpg';
+import brandSolaraImg from '../assets/images/exp_blue_mountains_1794960746314.jpg';
+import brandPacificImg from '../assets/images/prod_hemp_trail_1794960752889.jpg';
 
 export const BRANDS: BrandPartner[] = [
   {

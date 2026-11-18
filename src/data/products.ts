@@ -1,19 +1,19 @@
 import { Product } from '../types';
 
-// ES Module Imports for all product assets so Vite bundles them into dist/assets/
-import auraSunglassesImg from '../assets/products/aura-sunglasses.svg';
-import auraDetailImg from '../assets/products/aura-sunglasses-detail.svg';
-import kallistaSunglassesImg from '../assets/products/kallista-sunglasses.svg';
-import sailclothDuffelImg from '../assets/products/sailcloth-duffel.svg';
-import titaniumCutleryImg from '../assets/products/titanium-cutlery.svg';
-import merinoCubesImg from '../assets/products/merino-cubes.svg';
-import solarLanternImg from '../assets/products/solar-lantern.svg';
-import climbingRopeLeashImg from '../assets/products/climbing-rope-leash.svg';
-import mineralSunscreenImg from '../assets/products/mineral-sunscreen.svg';
-import sandFreeTowelImg from '../assets/products/sand-free-towel.svg';
-import stormAnorakImg from '../assets/products/storm-anorak.svg';
-import hempShortsImg from '../assets/products/hemp-shorts.svg';
-import hempCapImg from '../assets/products/hemp-cap.svg';
+// ES Module Imports for realistic product photography so Vite bundles them into dist/assets/
+import auraSunglassesImg from '../assets/images/prod_aura_eyewear_1794960749056.jpg';
+import auraDetailImg from '../assets/images/blog_travel_essentials_1794960748254.jpg';
+import kallistaSunglassesImg from '../assets/images/prod_kallista_eyewear_1794960749978.jpg';
+import sailclothDuffelImg from '../assets/images/prod_sailcloth_duffel_1794960750862.jpg';
+import titaniumCutleryImg from '../assets/images/prod_solar_camp_1794960750779.jpg';
+import merinoCubesImg from '../assets/images/prod_merino_travel_1794960752425.jpg';
+import solarLanternImg from '../assets/images/prod_solar_camp_1794960750779.jpg';
+import climbingRopeLeashImg from '../assets/images/prod_hemp_trail_1794960752889.jpg';
+import mineralSunscreenImg from '../assets/images/prod_sun_coastal_1794960751880.jpg';
+import sandFreeTowelImg from '../assets/images/prod_sun_coastal_1794960751880.jpg';
+import stormAnorakImg from '../assets/images/prod_storm_anorak_1794960751441.jpg';
+import hempShortsImg from '../assets/images/prod_hemp_trail_1794960752889.jpg';
+import hempCapImg from '../assets/images/prod_hemp_trail_1794960752889.jpg';
 
 export const PRODUCTS: Product[] = [
   {

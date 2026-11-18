@@ -2,10 +2,10 @@ import React from 'react';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 import { PageCTA } from '../components/PageCTA';
 
-import aboutExpeditionImg from '../assets/images/about-expedition.svg';
-import avatarJulian from '../assets/team/avatar-julian.svg';
-import avatarMaya from '../assets/team/avatar-maya.svg';
-import avatarFinnigan from '../assets/team/avatar-finnigan.svg';
+import aboutExpeditionImg from '../assets/images/about_ocean_kayak_1794960746281.jpg';
+import avatarJulian from '../assets/images/blog_hiking_uv400_1794960747927.jpg';
+import avatarMaya from '../assets/images/prod_storm_anorak_1794960751441.jpg';
+import avatarFinnigan from '../assets/images/blog_gear_care_1794960749398.jpg';
 
 interface AboutPageProps {
   setCurrentTab: (tab: string) => void;
@@ -211,7 +211,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setCurrentTab, setSelected
               <img
                 src={member.image}
                 alt={member.name}
-                className="w-20 h-20 rounded-full object-cover mx-auto border border-[#023047]/15"
+                className="w-20 h-20 rounded-full object-cover object-top mx-auto border border-[#023047]/15"
               />
               <div>
                 <h3 className="font-bold text-lg text-[#023047] font-['Outfit']">{member.name}</h3>

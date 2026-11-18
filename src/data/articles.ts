@@ -1,18 +1,18 @@
 import { Article } from '../types';
 
-// ES Module imports for article cover illustrations and team avatars
-import artTravelEssentialsImg from '../assets/articles/art-travel-essentials.svg';
-import artSunProtectionImg from '../assets/articles/art-sun-protection.svg';
-import artGearLongevityImg from '../assets/articles/art-gear-longevity.svg';
-import artBrandSpotlightImg from '../assets/articles/art-brand-spotlight.svg';
-import artLeaveNoTraceImg from '../assets/articles/art-leave-no-trace.svg';
-import artCoastalExpeditionsImg from '../assets/articles/art-coastal-expeditions.svg';
-import artHikingUv400Img from '../assets/articles/art-hiking-uv400-backpacks.svg';
+// ES Module imports for realistic article nature photography and team portraits
+import artTravelEssentialsImg from '../assets/images/blog_travel_essentials_1794960748254.jpg';
+import artSunProtectionImg from '../assets/images/exp_ningaloo_reef_1794960747097.jpg';
+import artGearLongevityImg from '../assets/images/blog_gear_care_1794960749398.jpg';
+import artBrandSpotlightImg from '../assets/images/hero_coastal_adventure_1794960745571.jpg';
+import artLeaveNoTraceImg from '../assets/images/exp_blue_mountains_1794960746314.jpg';
+import artCoastalExpeditionsImg from '../assets/images/exp_great_ocean_1794960746750.jpg';
+import artHikingUv400Img from '../assets/images/blog_hiking_uv400_1794960747927.jpg';
 
-import avatarJulian from '../assets/team/avatar-julian.svg';
-import avatarMaya from '../assets/team/avatar-maya.svg';
-import avatarFinnigan from '../assets/team/avatar-finnigan.svg';
-import avatarZara from '../assets/team/avatar-zara.svg';
+import avatarJulian from '../assets/images/blog_hiking_uv400_1794960747927.jpg';
+import avatarMaya from '../assets/images/prod_storm_anorak_1794960751441.jpg';
+import avatarFinnigan from '../assets/images/blog_gear_care_1794960749398.jpg';
+import avatarZara from '../assets/images/hero_coastal_adventure_1794960745571.jpg';
 
 export const ARTICLES: Article[] = [
   {

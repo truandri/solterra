@@ -17,7 +17,7 @@ import { ProductCard } from '../components/ProductCard';
 import { PageCTA } from '../components/PageCTA';
 import { useCart } from '../context/CartContext';
 
-import heroCoastalImg from '../assets/images/hero-coastal.svg';
+import heroCoastalImg from '../assets/images/hero_coastal_adventure_1794960745571.jpg';
 
 interface HomePageProps {
   setCurrentTab: (tab: string) => void;

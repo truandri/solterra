@@ -18,6 +18,7 @@ import { ExperiencesPage } from './pages/ExperiencesPage';
 import { ContactPage } from './pages/ContactPage';
 import { HikingGearGuidePage } from './pages/HikingGearGuidePage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
+import { TermsPage } from './pages/TermsPage';
 
 const DEFAULT_META = {
   title: 'Solterra | Sustainable Outdoor Lifestyle Marketplace & Travel Essentials',
@@ -50,6 +51,7 @@ const TAB_TO_HASH: Record<string, string> = {
   experiences: '#/experiences',
   contact: '#/contact',
   privacy: '#/privacy-policy',
+  terms: '#/terms-and-conditions',
   'hiking-guide': '#/blog/eco-friendly-hiking-backpacks-uv400-sunglasses'
 };
 
@@ -63,6 +65,7 @@ function getTabFromHash(): string {
   if (hash === '#/experiences') return 'experiences';
   if (hash === '#/contact') return 'contact';
   if (hash === '#/privacy-policy') return 'privacy';
+  if (hash === '#/terms-and-conditions') return 'terms';
   return 'home';
 }
 
@@ -168,6 +171,13 @@ export function SolterraApp() {
       case 'privacy':
         return (
           <PrivacyPolicyPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
+      case 'terms':
+        return (
+          <TermsPage
             setCurrentTab={setCurrentTab}
             setSelectedCategory={setSelectedCategory}
           />

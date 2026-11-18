@@ -1,9 +1,9 @@
 import { Experience } from '../types';
 
-// ES Module imports for sustainable experience assets
-import expKayakImg from '../assets/experiences/exp-kayak.svg';
-import expBlueMountainsImg from '../assets/experiences/exp-bluemountains.svg';
-import expNingalooImg from '../assets/experiences/exp-ningaloo.svg';
+// ES Module imports for sustainable experience nature photography
+import expKayakImg from '../assets/images/about_ocean_kayak_1794960746281.jpg';
+import expBlueMountainsImg from '../assets/images/exp_blue_mountains_1794960746314.jpg';
+import expNingalooImg from '../assets/images/exp_ningaloo_reef_1794960747097.jpg';
 
 export const EXPERIENCES: Experience[] = [
   {

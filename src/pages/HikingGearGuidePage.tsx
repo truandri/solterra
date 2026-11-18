@@ -17,8 +17,8 @@ import {
   Sparkles,
   Sun
 } from 'lucide-react';
-import artHikingUv400Img from '../assets/articles/art-hiking-uv400-backpacks.svg';
-import avatarMaya from '../assets/team/avatar-maya.svg';
+import artHikingUv400Img from '../assets/images/blog_hiking_uv400_1794960747927.jpg';
+import avatarMaya from '../assets/images/prod_storm_anorak_1794960751441.jpg';
 import { PRODUCTS } from '../data/products';
 import { useCart } from '../context/CartContext';
 import { PageCTA } from '../components/PageCTA';
@@ -191,7 +191,7 @@ export const HikingGearGuidePage: React.FC<HikingGearGuidePageProps> = ({
               <img
                 src={avatarMaya}
                 alt="Maya Henderson"
-                className="w-10 h-10 rounded-full object-cover border border-[#023047]/20"
+                className="w-10 h-10 rounded-full object-cover object-top border border-[#023047]/20"
               />
               <div>
                 <div className="text-sm font-bold text-[#023047]">Maya Henderson</div>
