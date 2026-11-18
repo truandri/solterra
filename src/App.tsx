@@ -17,6 +17,7 @@ import { BlogPage } from './pages/BlogPage';
 import { ExperiencesPage } from './pages/ExperiencesPage';
 import { ContactPage } from './pages/ContactPage';
 import { HikingGearGuidePage } from './pages/HikingGearGuidePage';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 
 const DEFAULT_META = {
   title: 'Solterra | Sustainable Outdoor Lifestyle Marketplace & Travel Essentials',
@@ -48,6 +49,7 @@ const TAB_TO_HASH: Record<string, string> = {
   blog: '#/blog',
   experiences: '#/experiences',
   contact: '#/contact',
+  privacy: '#/privacy-policy',
   'hiking-guide': '#/blog/eco-friendly-hiking-backpacks-uv400-sunglasses'
 };
 
@@ -60,6 +62,7 @@ function getTabFromHash(): string {
   if (hash === '#/blog') return 'blog';
   if (hash === '#/experiences') return 'experiences';
   if (hash === '#/contact') return 'contact';
+  if (hash === '#/privacy-policy') return 'privacy';
   return 'home';
 }
 
@@ -117,14 +120,30 @@ export function SolterraApp() {
           <ProductsPage
             selectedCategory={selectedCategory}
             setSelectedCategory={setSelectedCategory}
+            setCurrentTab={setCurrentTab}
           />
         );
       case 'about':
-        return <AboutPage setCurrentTab={setCurrentTab} />;
+        return (
+          <AboutPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
       case 'sustainability':
-        return <SustainabilityPage />;
+        return (
+          <SustainabilityPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
       case 'blog':
-        return <BlogPage setCurrentTab={setCurrentTab} />;
+        return (
+          <BlogPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
       case 'hiking-guide':
         return (
           <HikingGearGuidePage
@@ -133,9 +152,26 @@ export function SolterraApp() {
           />
         );
       case 'experiences':
-        return <ExperiencesPage />;
+        return (
+          <ExperiencesPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
       case 'contact':
-        return <ContactPage />;
+        return (
+          <ContactPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
+      case 'privacy':
+        return (
+          <PrivacyPolicyPage
+            setCurrentTab={setCurrentTab}
+            setSelectedCategory={setSelectedCategory}
+          />
+        );
       default:
         return (
           <HomePage
@@ -147,7 +183,7 @@ export function SolterraApp() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#023047] font-sans antialiased selection:bg-[#ffb703] selection:text-[#023047]">
+    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#023047] font-sans antialiased selection:bg-[#8ecae6] selection:text-[#023047]">
       {/* Global Header */}
       <Header currentTab={currentTab} setCurrentTab={setCurrentTab} />
 
@@ -156,7 +192,7 @@ export function SolterraApp() {
         {renderCurrentPage()}
       </main>
 
-      {/* Global Footer */}
+      {/* Global Footer rendered on every page */}
       <Footer setCurrentTab={setCurrentTab} />
 
       {/* Global Modals & Drawers */}
