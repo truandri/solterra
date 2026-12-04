@@ -119,10 +119,15 @@ export const Footer: React.FC<FooterProps> = ({ setCurrentTab }) => {
         </div>
 
         {/* Bottom Row: Copyright & Acknowledgement */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-white/60">
-          <p>Copyright 2026 Solterra. All rights reserved.</p>
-          <p className="max-w-xl sm:text-right">
-            We acknowledge the Traditional Custodians of country throughout Australia and their continuing connection to land, sea, and community.
+        <div className="space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-white/60">
+            <p>Copyright 2026 Solterra. All rights reserved.</p>
+            <p className="max-w-xl sm:text-right">
+              We acknowledge the Traditional Custodians of country throughout Australia and their continuing connection to land, sea, and community.
+            </p>
+          </div>
+          <p className="pt-4 border-t border-white/10 text-xs text-white/55 leading-relaxed">
+            This website is a student-created prototype developed for an academic assessment at Flinders University. The business, products and services presented are fictional and are not available for purchase or commercial engagement. This website is intended for educational purposes only.
           </p>
         </div>
       </div>
